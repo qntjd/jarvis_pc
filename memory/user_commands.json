@@ -1,0 +1,16 @@
+{
+  "개발 시작": [
+    {
+      "action": "run_program",
+      "target": "vscode"
+    },
+    {
+      "action": "run_program",
+      "target": "chrome"
+    },
+    {
+      "action": "run_program",
+      "target": "cmd"
+    }
+  ]
+}
